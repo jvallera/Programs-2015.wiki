@@ -1,0 +1,1 @@
+This is an archive and recap of Hive NYC programs and offerings from 2015. It is an evolving documention and reflection that can be shared openly and freely. 
